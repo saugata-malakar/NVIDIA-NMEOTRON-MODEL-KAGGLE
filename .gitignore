@@ -1,0 +1,20 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data and Models
+adapters/
+submissions/
+test.csv
+train.csv
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
